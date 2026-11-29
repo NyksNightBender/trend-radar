@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 27 November 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 28 November 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [2027 UEFA ülkeler sıralaması](https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1) | 18,122 | ~426 | 42.5× |
-| 2 | [Doğan Alemdar](https://tr.wikipedia.org/wiki/Do%C4%9Fan_Alemdar) · Türk millî futbolcu | 12,182 | ~16 | 243.6× |
-| 3 | [Sera Kadıgil](https://tr.wikipedia.org/wiki/Sera_Kad%C4%B1gil) · Türk siyasetçi ve avukat | 11,709 | ~176 | 66.7× |
-| 4 | [2026 UEFA ülkeler sıralaması](https://tr.wikipedia.org/wiki/2026_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1) | 10,406 | ~264 | 39.4× |
-| 5 | [Hikmet Çetin](https://tr.wikipedia.org/wiki/Hikmet_%C3%87etin) · Türk diplomat ve siyasetçi | 9,422 | ~64 | 147.2× |
+| 1 | [Cengiz Topel](https://tr.wikipedia.org/wiki/Cengiz_Topel) · Türk pilot yüzbaşı (1934-1964) | 18,548 | ~112 | 165.6× |
+| 2 | [Sera Kadıgil](https://tr.wikipedia.org/wiki/Sera_Kad%C4%B1gil) · Türk siyasetçi ve avukat | 7,825 | ~184 | 42.6× |
+| 3 | [Tahir Elçi](https://tr.wikipedia.org/wiki/Tahir_El%C3%A7i) · Türk hukukçu ve aktivist | 4,962 | ~44 | 99.2× |
+| 4 | [Yunus Akgün](https://tr.wikipedia.org/wiki/Yunus_Akg%C3%BCn) · Türk futbolcu | 4,167 | ~224 | 18.6× |
+| 5 | [Mustafa Keser](https://tr.wikipedia.org/wiki/Mustafa_Keser) · Türk halk müziği sanatçısı | 3,628 | ~50 | 72.6× |
 <!-- TODAY:END -->
 
 ## Why
