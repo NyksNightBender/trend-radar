@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 28 November 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 29 November 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Cengiz Topel](https://tr.wikipedia.org/wiki/Cengiz_Topel) · Türk pilot yüzbaşı (1934-1964) | 18,548 | ~112 | 165.6× |
-| 2 | [Sera Kadıgil](https://tr.wikipedia.org/wiki/Sera_Kad%C4%B1gil) · Türk siyasetçi ve avukat | 7,825 | ~184 | 42.6× |
-| 3 | [Tahir Elçi](https://tr.wikipedia.org/wiki/Tahir_El%C3%A7i) · Türk hukukçu ve aktivist | 4,962 | ~44 | 99.2× |
-| 4 | [Yunus Akgün](https://tr.wikipedia.org/wiki/Yunus_Akg%C3%BCn) · Türk futbolcu | 4,167 | ~224 | 18.6× |
-| 5 | [Mustafa Keser](https://tr.wikipedia.org/wiki/Mustafa_Keser) · Türk halk müziği sanatçısı | 3,628 | ~50 | 72.6× |
+| 1 | [Cengiz Topel](https://tr.wikipedia.org/wiki/Cengiz_Topel) · Türk pilot yüzbaşı (1934-1964) | 23,411 | ~112 | 209× |
+| 2 | [Agit Kabayel](https://tr.wikipedia.org/wiki/Agit_Kabayel) · Alman profesyonel boksör | 12,537 | ~102 | 123.5× |
+| 3 | [Antilop](https://tr.wikipedia.org/wiki/Antilop) · Otobur bir memeli hayvan | 4,355 | ~17 | 87.1× |
+| 4 | [Kaya Çilingiroğlu](https://tr.wikipedia.org/wiki/Kaya_%C3%87ilingiro%C4%9Flu) · Türk spor yorumcusu ve eski yüzücü | 4,094 | ~125 | 32.8× |
+| 5 | [Sera Kadıgil](https://tr.wikipedia.org/wiki/Sera_Kad%C4%B1gil) · Türk siyasetçi ve avukat | 4,050 | ~192 | 21× |
 <!-- TODAY:END -->
 
 ## Why
