@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 29 November 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 30 November 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Cengiz Topel](https://tr.wikipedia.org/wiki/Cengiz_Topel) · Türk pilot yüzbaşı (1934-1964) | 23,411 | ~112 | 209× |
-| 2 | [Agit Kabayel](https://tr.wikipedia.org/wiki/Agit_Kabayel) · Alman profesyonel boksör | 12,537 | ~102 | 123.5× |
-| 3 | [Antilop](https://tr.wikipedia.org/wiki/Antilop) · Otobur bir memeli hayvan | 4,355 | ~17 | 87.1× |
-| 4 | [Kaya Çilingiroğlu](https://tr.wikipedia.org/wiki/Kaya_%C3%87ilingiro%C4%9Flu) · Türk spor yorumcusu ve eski yüzücü | 4,094 | ~125 | 32.8× |
-| 5 | [Sera Kadıgil](https://tr.wikipedia.org/wiki/Sera_Kad%C4%B1gil) · Türk siyasetçi ve avukat | 4,050 | ~192 | 21× |
+| 1 | [Cengiz Topel](https://tr.wikipedia.org/wiki/Cengiz_Topel) · Türk pilot yüzbaşı (1934-1964) | 14,120 | ~112 | 126.1× |
+| 2 | [Dušan Vlahović](https://tr.wikipedia.org/wiki/Du%C5%A1an_Vlahovi%C4%87) · Sırp futbolcu (d. 2000) | 4,851 | ~158 | 30.8× |
+| 3 | [Ekrem İmamoğlu](https://tr.wikipedia.org/wiki/Ekrem_%C4%B0mamo%C4%9Flu) · 72. İstanbul Büyükşehir Belediye Başkanı | 5,045 | ~406 | 12.4× |
+| 4 | [Mahinur Özdemir Göktaş](https://tr.wikipedia.org/wiki/Mahinur_%C3%96zdemir_G%C3%B6kta%C5%9F) · Türkiye Cumhuriyeti Aile ve Sosyal Hizmetler Bakanı | 4,822 | ~330 | 14.6× |
+| 5 | [Agit Kabayel](https://tr.wikipedia.org/wiki/Agit_Kabayel) · Alman profesyonel boksör | 4,473 | ~106 | 42× |
 <!-- TODAY:END -->
 
 ## Why
