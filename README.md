@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 30 November 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 1 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Cengiz Topel](https://tr.wikipedia.org/wiki/Cengiz_Topel) · Türk pilot yüzbaşı (1934-1964) | 14,120 | ~112 | 126.1× |
-| 2 | [Dušan Vlahović](https://tr.wikipedia.org/wiki/Du%C5%A1an_Vlahovi%C4%87) · Sırp futbolcu (d. 2000) | 4,851 | ~158 | 30.8× |
-| 3 | [Ekrem İmamoğlu](https://tr.wikipedia.org/wiki/Ekrem_%C4%B0mamo%C4%9Flu) · 72. İstanbul Büyükşehir Belediye Başkanı | 5,045 | ~406 | 12.4× |
-| 4 | [Mahinur Özdemir Göktaş](https://tr.wikipedia.org/wiki/Mahinur_%C3%96zdemir_G%C3%B6kta%C5%9F) · Türkiye Cumhuriyeti Aile ve Sosyal Hizmetler Bakanı | 4,822 | ~330 | 14.6× |
-| 5 | [Agit Kabayel](https://tr.wikipedia.org/wiki/Agit_Kabayel) · Alman profesyonel boksör | 4,473 | ~106 | 42× |
+| 1 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 21,174 | ~379 | 55.9× |
+| 2 | [Michael Caine](https://tr.wikipedia.org/wiki/Michael_Caine) · İngiliz oyuncu (1933—2026) | 11,365 | ~33 | 227.3× |
+| 3 | [Mike Tyson](https://tr.wikipedia.org/wiki/Mike_Tyson) · Amerikalı boksör | 10,871 | ~274 | 39.7× |
+| 4 | [Gökmen Çiçek](https://tr.wikipedia.org/wiki/G%C3%B6kmen_%C3%87i%C3%A7ek) | 8,972 | ~32 | 179.4× |
+| 5 | [Cengiz Topel](https://tr.wikipedia.org/wiki/Cengiz_Topel) · Türk pilot yüzbaşı (1934-1964) | 5,305 | ~112 | 47.4× |
 <!-- TODAY:END -->
 
 ## Why
