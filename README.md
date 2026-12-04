@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 2 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 3 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 17,292 | ~379 | 45.6× |
-| 2 | [Warren Buffett](https://tr.wikipedia.org/wiki/Warren_Buffett) · Amerikalı yatırımcı ve hayırsever (1930–2026) | 16,219 | ~60 | 268.1× |
-| 3 | [Michael Caine](https://tr.wikipedia.org/wiki/Michael_Caine) · İngiliz oyuncu (1933—2026) | 11,612 | ~36 | 232.2× |
-| 4 | [Mike Tyson](https://tr.wikipedia.org/wiki/Mike_Tyson) · Amerikalı boksör | 6,132 | ~274 | 22.4× |
-| 5 | [Ahmet Yozgatlıgil](https://tr.wikipedia.org/wiki/Ahmet_Yozgatl%C4%B1gil) | 5,196 | ~50 | 103.9× |
+| 1 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 7,977 | ~379 | 21× |
+| 2 | [Yasemin Ergene](https://tr.wikipedia.org/wiki/Yasemin_Ergene) · Türk oyuncu | 5,150 | ~366 | 14.1× |
+| 3 | [Warren Buffett](https://tr.wikipedia.org/wiki/Warren_Buffett) · Amerikalı yatırımcı ve hayırsever (1930–2026) | 4,427 | ~60 | 73.2× |
+| 4 | [Mahinur Özdemir Göktaş](https://tr.wikipedia.org/wiki/Mahinur_%C3%96zdemir_G%C3%B6kta%C5%9F) · Türkiye Cumhuriyeti Aile ve Sosyal Hizmetler Bakanı | 4,469 | ~444 | 10.1× |
+| 5 | [Michael Caine](https://tr.wikipedia.org/wiki/Michael_Caine) · İngiliz oyuncu (1933—2026) | 3,028 | ~38 | 60.6× |
 <!-- TODAY:END -->
 
 ## Why
