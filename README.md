@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 3 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 4 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 7,977 | ~379 | 21× |
-| 2 | [Yasemin Ergene](https://tr.wikipedia.org/wiki/Yasemin_Ergene) · Türk oyuncu | 5,150 | ~366 | 14.1× |
-| 3 | [Warren Buffett](https://tr.wikipedia.org/wiki/Warren_Buffett) · Amerikalı yatırımcı ve hayırsever (1930–2026) | 4,427 | ~60 | 73.2× |
-| 4 | [Mahinur Özdemir Göktaş](https://tr.wikipedia.org/wiki/Mahinur_%C3%96zdemir_G%C3%B6kta%C5%9F) · Türkiye Cumhuriyeti Aile ve Sosyal Hizmetler Bakanı | 4,469 | ~444 | 10.1× |
-| 5 | [Michael Caine](https://tr.wikipedia.org/wiki/Michael_Caine) · İngiliz oyuncu (1933—2026) | 3,028 | ~38 | 60.6× |
+| 1 | [Yusuf Ziya Kavakcı](https://tr.wikipedia.org/wiki/Yusuf_Ziya_Kavakc%C4%B1) | 13,038 | ~6 | 260.8× |
+| 2 | [Merve Kavakcı](https://tr.wikipedia.org/wiki/Merve_Kavakc%C4%B1) · Türk akademisyen, siyasetçi ve diplomat | 6,918 | ~54 | 128.1× |
+| 3 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 6,117 | ~402 | 15.2× |
+| 4 | [Mahinur Özdemir Göktaş](https://tr.wikipedia.org/wiki/Mahinur_%C3%96zdemir_G%C3%B6kta%C5%9F) · Türkiye Cumhuriyeti Aile ve Sosyal Hizmetler Bakanı | 3,392 | ~444 | 7.6× |
+| 5 | [Recep Uçar](https://tr.wikipedia.org/wiki/Recep_U%C3%A7ar) · Türk teknik direktör ve futbolcu | 2,775 | ~26 | 55.5× |
 <!-- TODAY:END -->
 
 ## Why
