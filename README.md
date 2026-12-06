@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 4 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 5 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Yusuf Ziya Kavakcı](https://tr.wikipedia.org/wiki/Yusuf_Ziya_Kavakc%C4%B1) | 13,038 | ~6 | 260.8× |
-| 2 | [Merve Kavakcı](https://tr.wikipedia.org/wiki/Merve_Kavakc%C4%B1) · Türk akademisyen, siyasetçi ve diplomat | 6,918 | ~54 | 128.1× |
-| 3 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 6,117 | ~402 | 15.2× |
-| 4 | [Mahinur Özdemir Göktaş](https://tr.wikipedia.org/wiki/Mahinur_%C3%96zdemir_G%C3%B6kta%C5%9F) · Türkiye Cumhuriyeti Aile ve Sosyal Hizmetler Bakanı | 3,392 | ~444 | 7.6× |
-| 5 | [Recep Uçar](https://tr.wikipedia.org/wiki/Recep_U%C3%A7ar) · Türk teknik direktör ve futbolcu | 2,775 | ~26 | 55.5× |
+| 1 | [Birleşmiş Milletler üyesi devletler](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_%C3%BCyesi_devletler) · Birleşmiş Milletlere üye olan devletler | 4,787 | ~61 | 78.5× |
+| 2 | [İstiklâl Marşı](https://tr.wikipedia.org/wiki/%C4%B0stikl%C3%A2l_Mar%C5%9F%C4%B1) · Türkiye ve Kuzey Kıbrıs'ın ulusal marşı | 4,229 | ~270 | 15.7× |
+| 3 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 4,353 | ~428 | 10.2× |
+| 4 | [Yasemin Ergene](https://tr.wikipedia.org/wiki/Yasemin_Ergene) · Türk oyuncu | 3,751 | ~377 | 9.9× |
+| 5 | [Nidal Malik Hasan](https://tr.wikipedia.org/wiki/Nidal_Malik_Hasan) · Amerikalı asker | 3,180 | ~0 | 63.6× |
 <!-- TODAY:END -->
 
 ## Why
