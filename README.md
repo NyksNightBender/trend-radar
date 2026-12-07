@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 5 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 6 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Birleşmiş Milletler üyesi devletler](https://tr.wikipedia.org/wiki/Birle%C5%9Fmi%C5%9F_Milletler_%C3%BCyesi_devletler) · Birleşmiş Milletlere üye olan devletler | 4,787 | ~61 | 78.5× |
-| 2 | [İstiklâl Marşı](https://tr.wikipedia.org/wiki/%C4%B0stikl%C3%A2l_Mar%C5%9F%C4%B1) · Türkiye ve Kuzey Kıbrıs'ın ulusal marşı | 4,229 | ~270 | 15.7× |
-| 3 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 4,353 | ~428 | 10.2× |
-| 4 | [Yasemin Ergene](https://tr.wikipedia.org/wiki/Yasemin_Ergene) · Türk oyuncu | 3,751 | ~377 | 9.9× |
-| 5 | [Nidal Malik Hasan](https://tr.wikipedia.org/wiki/Nidal_Malik_Hasan) · Amerikalı asker | 3,180 | ~0 | 63.6× |
+| 1 | [Leroy Sané](https://tr.wikipedia.org/wiki/Leroy_San%C3%A9) · Alman millî futbolcu | 10,230 | ~130 | 78.7× |
+| 2 | [Fabio Miretti](https://tr.wikipedia.org/wiki/Fabio_Miretti) · İtalyan futbolcu | 8,851 | ~15 | 177× |
+| 3 | [Ali Habeşoğlu](https://tr.wikipedia.org/wiki/Ali_Habe%C5%9Fo%C4%9Flu) · Türk futbolcu | 6,621 | ~17 | 132.4× |
+| 4 | [Cumhuriyetçi Türk Partisi](https://tr.wikipedia.org/wiki/Cumhuriyet%C3%A7i_T%C3%BCrk_Partisi) · Kuzey Kıbrıs'ta bir siyasi parti | 5,371 | ~102 | 52.7× |
+| 5 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 4,839 | ~428 | 11.3× |
 <!-- TODAY:END -->
 
 ## Why
