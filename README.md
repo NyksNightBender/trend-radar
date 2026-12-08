@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 6 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 7 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Leroy Sané](https://tr.wikipedia.org/wiki/Leroy_San%C3%A9) · Alman millî futbolcu | 10,230 | ~130 | 78.7× |
-| 2 | [Fabio Miretti](https://tr.wikipedia.org/wiki/Fabio_Miretti) · İtalyan futbolcu | 8,851 | ~15 | 177× |
-| 3 | [Ali Habeşoğlu](https://tr.wikipedia.org/wiki/Ali_Habe%C5%9Fo%C4%9Flu) · Türk futbolcu | 6,621 | ~17 | 132.4× |
-| 4 | [Cumhuriyetçi Türk Partisi](https://tr.wikipedia.org/wiki/Cumhuriyet%C3%A7i_T%C3%BCrk_Partisi) · Kuzey Kıbrıs'ta bir siyasi parti | 5,371 | ~102 | 52.7× |
-| 5 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 4,839 | ~428 | 11.3× |
+| 1 | [Leroy Sané](https://tr.wikipedia.org/wiki/Leroy_San%C3%A9) · Alman millî futbolcu | 11,296 | ~130 | 86.9× |
+| 2 | [Cumhuriyetçi Türk Partisi](https://tr.wikipedia.org/wiki/Cumhuriyet%C3%A7i_T%C3%BCrk_Partisi) · Kuzey Kıbrıs'ta bir siyasi parti | 6,982 | ~104 | 67.1× |
+| 3 | [Sıla Usar İncirli](https://tr.wikipedia.org/wiki/S%C4%B1la_Usar_%C4%B0ncirli) · Kıbrıslı Türk politikacı | 5,959 | ~68 | 87× |
+| 4 | [2026 Kuzey Kıbrıs Türk Cumhuriyeti genel seçimleri](https://tr.wikipedia.org/wiki/2026_Kuzey_K%C4%B1br%C4%B1s_T%C3%BCrk_Cumhuriyeti_genel_se%C3%A7imleri) | 5,427 | ~128 | 42.2× |
+| 5 | [Hasan Küçükakyüz](https://tr.wikipedia.org/wiki/Hasan_K%C3%BC%C3%A7%C3%BCkaky%C3%BCz) · Eski Türk Hava Kuvvetleri Komutanı | 4,474 | ~28 | 89.5× |
 <!-- TODAY:END -->
 
 ## Why
