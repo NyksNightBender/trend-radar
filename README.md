@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 7 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 8 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Leroy Sané](https://tr.wikipedia.org/wiki/Leroy_San%C3%A9) · Alman millî futbolcu | 11,296 | ~130 | 86.9× |
-| 2 | [Cumhuriyetçi Türk Partisi](https://tr.wikipedia.org/wiki/Cumhuriyet%C3%A7i_T%C3%BCrk_Partisi) · Kuzey Kıbrıs'ta bir siyasi parti | 6,982 | ~104 | 67.1× |
-| 3 | [Sıla Usar İncirli](https://tr.wikipedia.org/wiki/S%C4%B1la_Usar_%C4%B0ncirli) · Kıbrıslı Türk politikacı | 5,959 | ~68 | 87× |
-| 4 | [2026 Kuzey Kıbrıs Türk Cumhuriyeti genel seçimleri](https://tr.wikipedia.org/wiki/2026_Kuzey_K%C4%B1br%C4%B1s_T%C3%BCrk_Cumhuriyeti_genel_se%C3%A7imleri) | 5,427 | ~128 | 42.2× |
-| 5 | [Hasan Küçükakyüz](https://tr.wikipedia.org/wiki/Hasan_K%C3%BC%C3%A7%C3%BCkaky%C3%BCz) · Eski Türk Hava Kuvvetleri Komutanı | 4,474 | ~28 | 89.5× |
+| 1 | [Bekir Bozdağ](https://tr.wikipedia.org/wiki/Bekir_Bozda%C4%9F) · Türk siyasetçi (1965–2026) | 185,798 | ~146 | 1272.6× |
+| 2 | [Necati Akpınar](https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar) · Türk yapımcı (1962–2026) | 53,367 | ~86 | 624.2× |
+| 3 | [AEK (futbol takımı)](https://tr.wikipedia.org/wiki/AEK_%28futbol_tak%C4%B1m%C4%B1%29) · Yunan futbol takımı | 25,471 | ~173 | 147.2× |
+| 4 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 11,706 | ~491 | 23.8× |
+| 5 | [Karamanoğulları Beyliği](https://tr.wikipedia.org/wiki/Karamano%C4%9Fullar%C4%B1_Beyli%C4%9Fi) · 1255-1487 yılları arasında Anadolu'da hüküm sürmüş eski bir Türk devleti | 5,293 | ~327 | 16.2× |
 <!-- TODAY:END -->
 
 ## Why
