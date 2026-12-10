@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 8 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 9 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Bekir Bozdağ](https://tr.wikipedia.org/wiki/Bekir_Bozda%C4%9F) · Türk siyasetçi (1965–2026) | 185,798 | ~146 | 1272.6× |
-| 2 | [Necati Akpınar](https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar) · Türk yapımcı (1962–2026) | 53,367 | ~86 | 624.2× |
-| 3 | [AEK (futbol takımı)](https://tr.wikipedia.org/wiki/AEK_%28futbol_tak%C4%B1m%C4%B1%29) · Yunan futbol takımı | 25,471 | ~173 | 147.2× |
-| 4 | [Susuz Yaz](https://tr.wikipedia.org/wiki/Susuz_Yaz) · 1963 yapımı Türk filmi | 11,706 | ~491 | 23.8× |
-| 5 | [Karamanoğulları Beyliği](https://tr.wikipedia.org/wiki/Karamano%C4%9Fullar%C4%B1_Beyli%C4%9Fi) · 1255-1487 yılları arasında Anadolu'da hüküm sürmüş eski bir Türk devleti | 5,293 | ~327 | 16.2× |
+| 1 | [Necati Akpınar](https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar) · Türk yapımcı (1962–2026) | 141,778 | ~86 | 1639.1× |
+| 2 | [Muhterem İnce](https://tr.wikipedia.org/wiki/Muhterem_%C4%B0nce) · Türk bürokrat | 51,661 | ~34 | 1033.2× |
+| 3 | [Bekir Bozdağ](https://tr.wikipedia.org/wiki/Bekir_Bozda%C4%9F) · Türk siyasetçi (1965–2026) | 45,929 | ~152 | 302.2× |
+| 4 | [2027 UEFA ülkeler sıralaması](https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1) | 9,822 | ~546 | 18× |
+| 5 | [Levent Alpöge](https://tr.wikipedia.org/wiki/Levent_Alp%C3%B6ge) · Türk-Amerikalı matematikçi | 7,030 | ~705 | 10× |
 <!-- TODAY:END -->
 
 ## Why
