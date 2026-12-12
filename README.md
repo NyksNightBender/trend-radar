@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 10 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 11 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Necati Akpınar](https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar) · Türk yapımcı (1962–2026) | 55,799 | ~88 | 637.7× |
-| 2 | [Regaip Kandili](https://tr.wikipedia.org/wiki/Regaip_Kandili) · İslam'da halk arasında dinî bir gün | 21,423 | ~92 | 234.1× |
-| 3 | [2027 UEFA ülkeler sıralaması](https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1) | 19,062 | ~566 | 33.6× |
-| 4 | [2016 Beşiktaş saldırıları](https://tr.wikipedia.org/wiki/2016_Be%C5%9Fikta%C5%9F_sald%C4%B1r%C4%B1lar%C4%B1) · 10 Aralık 2016'da İstanbul'un Beşiktaş ilçesinde gerçekleştirilen iki ayrı bombalı saldırı | 11,378 | ~79 | 144× |
-| 5 | [Muhterem İnce](https://tr.wikipedia.org/wiki/Muhterem_%C4%B0nce) · Türk bürokrat | 11,049 | ~36 | 221× |
+| 1 | [Necati Akpınar](https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar) · Türk yapımcı (1962–2026) | 13,743 | ~90 | 151.9× |
+| 2 | [2027 UEFA ülkeler sıralaması](https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1) | 12,341 | ~606 | 20.4× |
+| 3 | [Gadi Ayzenkot](https://tr.wikipedia.org/wiki/Gadi_Ayzenkot) · 15. İsrail başbakanı (2026–görevde) | 8,500 | ~102 | 83.3× |
+| 4 | [Deniz Yavuzyılmaz](https://tr.wikipedia.org/wiki/Deniz_Yavuzy%C4%B1lmaz) · Türk siyasetçi | 7,921 | ~30 | 158.4× |
+| 5 | [Recep İvedik 8](https://tr.wikipedia.org/wiki/Recep_%C4%B0vedik_8) | 6,910 | ~370 | 18.7× |
 <!-- TODAY:END -->
 
 ## Why
