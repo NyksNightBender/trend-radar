@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 11 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 12 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Necati Akpınar](https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar) · Türk yapımcı (1962–2026) | 13,743 | ~90 | 151.9× |
-| 2 | [2027 UEFA ülkeler sıralaması](https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1) | 12,341 | ~606 | 20.4× |
-| 3 | [Gadi Ayzenkot](https://tr.wikipedia.org/wiki/Gadi_Ayzenkot) · 15. İsrail başbakanı (2026–görevde) | 8,500 | ~102 | 83.3× |
-| 4 | [Deniz Yavuzyılmaz](https://tr.wikipedia.org/wiki/Deniz_Yavuzy%C4%B1lmaz) · Türk siyasetçi | 7,921 | ~30 | 158.4× |
-| 5 | [Recep İvedik 8](https://tr.wikipedia.org/wiki/Recep_%C4%B0vedik_8) | 6,910 | ~370 | 18.7× |
+| 1 | [Necati Akpınar](https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar) · Türk yapımcı (1962–2026) | 10,796 | ~94 | 115.5× |
+| 2 | [Recep İvedik 8](https://tr.wikipedia.org/wiki/Recep_%C4%B0vedik_8) | 8,870 | ~414 | 21.5× |
+| 3 | [Derya Bedavacı](https://tr.wikipedia.org/wiki/Derya_Bedavac%C4%B1) | 5,231 | ~60 | 86.5× |
+| 4 | [Erdal Özyağcılar](https://tr.wikipedia.org/wiki/Erdal_%C3%96zya%C4%9Fc%C4%B1lar) · Türk tiyatrocu, sinema ve dizi oyuncusu | 4,036 | ~253 | 16× |
+| 5 | [Anthony Joshua](https://tr.wikipedia.org/wiki/Anthony_Joshua) · Nijerya asıllı İngiliz profesyonel boksör | 3,738 | ~147 | 25.4× |
 <!-- TODAY:END -->
 
 ## Why
