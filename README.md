@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 12 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 13 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Necati Akpınar](https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar) · Türk yapımcı (1962–2026) | 10,796 | ~94 | 115.5× |
-| 2 | [Recep İvedik 8](https://tr.wikipedia.org/wiki/Recep_%C4%B0vedik_8) | 8,870 | ~414 | 21.5× |
-| 3 | [Derya Bedavacı](https://tr.wikipedia.org/wiki/Derya_Bedavac%C4%B1) | 5,231 | ~60 | 86.5× |
-| 4 | [Erdal Özyağcılar](https://tr.wikipedia.org/wiki/Erdal_%C3%96zya%C4%9Fc%C4%B1lar) · Türk tiyatrocu, sinema ve dizi oyuncusu | 4,036 | ~253 | 16× |
-| 5 | [Anthony Joshua](https://tr.wikipedia.org/wiki/Anthony_Joshua) · Nijerya asıllı İngiliz profesyonel boksör | 3,738 | ~147 | 25.4× |
+| 1 | [Erdal Eren](https://tr.wikipedia.org/wiki/Erdal_Eren) · Türkiye Devrimci Komünist Partisi militanı | 13,607 | ~157 | 86.7× |
+| 2 | [Recep İvedik 8](https://tr.wikipedia.org/wiki/Recep_%C4%B0vedik_8) | 9,590 | ~447 | 21.5× |
+| 3 | [Necati Akpınar](https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar) · Türk yapımcı (1962–2026) | 7,496 | ~94 | 80.2× |
+| 4 | [Yunus Bülbül](https://tr.wikipedia.org/wiki/Yunus_B%C3%BClb%C3%BCl) · Türk müzisyen, oyuncu, yönetmen ve yapımcı | 3,876 | ~54 | 72.4× |
+| 5 | [Ceren Moray](https://tr.wikipedia.org/wiki/Ceren_Moray) · Türk oyuncu | 3,699 | ~236 | 15.7× |
 <!-- TODAY:END -->
 
 ## Why
