@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 13 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 14 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Erdal Eren](https://tr.wikipedia.org/wiki/Erdal_Eren) · Türkiye Devrimci Komünist Partisi militanı | 13,607 | ~157 | 86.7× |
-| 2 | [Recep İvedik 8](https://tr.wikipedia.org/wiki/Recep_%C4%B0vedik_8) | 9,590 | ~447 | 21.5× |
-| 3 | [Necati Akpınar](https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar) · Türk yapımcı (1962–2026) | 7,496 | ~94 | 80.2× |
-| 4 | [Yunus Bülbül](https://tr.wikipedia.org/wiki/Yunus_B%C3%BClb%C3%BCl) · Türk müzisyen, oyuncu, yönetmen ve yapımcı | 3,876 | ~54 | 72.4× |
-| 5 | [Ceren Moray](https://tr.wikipedia.org/wiki/Ceren_Moray) · Türk oyuncu | 3,699 | ~236 | 15.7× |
+| 1 | [Abdullah Kiğılı](https://tr.wikipedia.org/wiki/Abdullah_Ki%C4%9F%C4%B1l%C4%B1) · Türk iş insanı (1943–2026) | 50,083 | ~80 | 630× |
+| 2 | [G20](https://tr.wikipedia.org/wiki/G20) · 19 ülke ile birlikte Avrupa Birliği ve Afrika Birliği'nden oluşan forum | 15,625 | ~96 | 162.8× |
+| 3 | [Oğuz Kaan Salıcı](https://tr.wikipedia.org/wiki/O%C4%9Fuz_Kaan_Sal%C4%B1c%C4%B1) · Türk politikacı | 12,555 | ~61 | 205.8× |
+| 4 | [Erdal Eren](https://tr.wikipedia.org/wiki/Erdal_Eren) · Türkiye Devrimci Komünist Partisi militanı | 7,832 | ~164 | 47.8× |
+| 5 | [Alper Tezcan](https://tr.wikipedia.org/wiki/Alper_Tezcan) · Türk futbolcu | 5,307 | ~5 | 106.1× |
 <!-- TODAY:END -->
 
 ## Why
