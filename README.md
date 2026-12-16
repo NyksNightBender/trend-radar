@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 14 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 15 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Abdullah Kiğılı](https://tr.wikipedia.org/wiki/Abdullah_Ki%C4%9F%C4%B1l%C4%B1) · Türk iş insanı (1943–2026) | 50,083 | ~80 | 630× |
-| 2 | [G20](https://tr.wikipedia.org/wiki/G20) · 19 ülke ile birlikte Avrupa Birliği ve Afrika Birliği'nden oluşan forum | 15,625 | ~96 | 162.8× |
-| 3 | [Oğuz Kaan Salıcı](https://tr.wikipedia.org/wiki/O%C4%9Fuz_Kaan_Sal%C4%B1c%C4%B1) · Türk politikacı | 12,555 | ~61 | 205.8× |
-| 4 | [Erdal Eren](https://tr.wikipedia.org/wiki/Erdal_Eren) · Türkiye Devrimci Komünist Partisi militanı | 7,832 | ~164 | 47.8× |
-| 5 | [Alper Tezcan](https://tr.wikipedia.org/wiki/Alper_Tezcan) · Türk futbolcu | 5,307 | ~5 | 106.1× |
+| 1 | [G20](https://tr.wikipedia.org/wiki/G20) · 19 ülke ile birlikte Avrupa Birliği ve Afrika Birliği'nden oluşan forum | 17,032 | ~102 | 167× |
+| 2 | [Abdullah Kiğılı](https://tr.wikipedia.org/wiki/Abdullah_Ki%C4%9F%C4%B1l%C4%B1) · Türk iş insanı (1943–2026) | 14,572 | ~84 | 174.5× |
+| 3 | [Hendek operasyonları](https://tr.wikipedia.org/wiki/Hendek_operasyonlar%C4%B1) · TSK ve Türk Emniyeti'nin PKK'ya karşı Güneydoğu Anadolu'da düzenlediği operasyonlar | 11,003 | ~227 | 48.5× |
+| 4 | [II. Mehmed](https://tr.wikipedia.org/wiki/II._Mehmed) · 7. Osmanlı padişahı (1444–1446; 1451–1481) | 10,135 | ~2,022 | 5× |
+| 5 | [Feyyaz Duman](https://tr.wikipedia.org/wiki/Feyyaz_Duman) · Türk oyuncu | 6,772 | ~127 | 53.3× |
 <!-- TODAY:END -->
 
 ## Why
