@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 15 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 16 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [G20](https://tr.wikipedia.org/wiki/G20) · 19 ülke ile birlikte Avrupa Birliği ve Afrika Birliği'nden oluşan forum | 17,032 | ~102 | 167× |
-| 2 | [Abdullah Kiğılı](https://tr.wikipedia.org/wiki/Abdullah_Ki%C4%9F%C4%B1l%C4%B1) · Türk iş insanı (1943–2026) | 14,572 | ~84 | 174.5× |
-| 3 | [Hendek operasyonları](https://tr.wikipedia.org/wiki/Hendek_operasyonlar%C4%B1) · TSK ve Türk Emniyeti'nin PKK'ya karşı Güneydoğu Anadolu'da düzenlediği operasyonlar | 11,003 | ~227 | 48.5× |
-| 4 | [II. Mehmed](https://tr.wikipedia.org/wiki/II._Mehmed) · 7. Osmanlı padişahı (1444–1446; 1451–1481) | 10,135 | ~2,022 | 5× |
-| 5 | [Feyyaz Duman](https://tr.wikipedia.org/wiki/Feyyaz_Duman) · Türk oyuncu | 6,772 | ~127 | 53.3× |
+| 1 | [G20](https://tr.wikipedia.org/wiki/G20) · 19 ülke ile birlikte Avrupa Birliği ve Afrika Birliği'nden oluşan forum | 8,975 | ~106 | 84.3× |
+| 2 | [Abdullah Kiğılı](https://tr.wikipedia.org/wiki/Abdullah_Ki%C4%9F%C4%B1l%C4%B1) · Türk iş insanı (1943–2026) | 4,590 | ~85 | 54× |
+| 3 | [II. Mehmed](https://tr.wikipedia.org/wiki/II._Mehmed) · 7. Osmanlı padişahı (1444–1446; 1451–1481) | 6,507 | ~2,022 | 3.2× |
+| 4 | [Alparslan Bayraktar](https://tr.wikipedia.org/wiki/Alparslan_Bayraktar) · Türkiye Cumhuriyeti Enerji ve Tabii Kaynaklar Bakanı | 4,666 | ~224 | 20.8× |
+| 5 | [Hendek operasyonları](https://tr.wikipedia.org/wiki/Hendek_operasyonlar%C4%B1) · Türk Silahlı Kuvvetleri ve Türk Emniyet teşkilatının PKK terör örgütüne karşı Güneydoğu Anadolu'da düzenlediği operasyonlar | 4,117 | ~230 | 17.9× |
 <!-- TODAY:END -->
 
 ## Why
