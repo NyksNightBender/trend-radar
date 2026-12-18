@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 16 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 17 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [G20](https://tr.wikipedia.org/wiki/G20) · 19 ülke ile birlikte Avrupa Birliği ve Afrika Birliği'nden oluşan forum | 8,975 | ~106 | 84.3× |
-| 2 | [Abdullah Kiğılı](https://tr.wikipedia.org/wiki/Abdullah_Ki%C4%9F%C4%B1l%C4%B1) · Türk iş insanı (1943–2026) | 4,590 | ~85 | 54× |
-| 3 | [II. Mehmed](https://tr.wikipedia.org/wiki/II._Mehmed) · 7. Osmanlı padişahı (1444–1446; 1451–1481) | 6,507 | ~2,022 | 3.2× |
-| 4 | [Alparslan Bayraktar](https://tr.wikipedia.org/wiki/Alparslan_Bayraktar) · Türkiye Cumhuriyeti Enerji ve Tabii Kaynaklar Bakanı | 4,666 | ~224 | 20.8× |
-| 5 | [Hendek operasyonları](https://tr.wikipedia.org/wiki/Hendek_operasyonlar%C4%B1) · Türk Silahlı Kuvvetleri ve Türk Emniyet teşkilatının PKK terör örgütüne karşı Güneydoğu Anadolu'da düzenlediği operasyonlar | 4,117 | ~230 | 17.9× |
+| 1 | [2027 UEFA ülkeler sıralaması](https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1) | 8,580 | ~895 | 9.6× |
+| 2 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 5,995 | ~0 | 119.9× |
+| 3 | [Jülide Kural](https://tr.wikipedia.org/wiki/J%C3%BClide_Kural) · Türk kadın oyuncu | 5,908 | ~54 | 109.4× |
+| 4 | [M12 (İstanbul Metrosu)](https://tr.wikipedia.org/wiki/M12_%28%C4%B0stanbul_Metrosu%29) · İnşa hâlindeki İstanbul Metrosu hattı | 6,352 | ~630 | 10.1× |
+| 5 | [Nesrin Cavadzade](https://tr.wikipedia.org/wiki/Nesrin_Cavadzade) · Azerbaycan asıllı Türk oyuncu (1982 doğumlu) | 4,415 | ~236 | 18.7× |
 <!-- TODAY:END -->
 
 ## Why
