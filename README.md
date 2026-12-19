@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 17 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 18 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [2027 UEFA ülkeler sıralaması](https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1) | 8,580 | ~895 | 9.6× |
-| 2 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 5,995 | ~0 | 119.9× |
-| 3 | [Jülide Kural](https://tr.wikipedia.org/wiki/J%C3%BClide_Kural) · Türk kadın oyuncu | 5,908 | ~54 | 109.4× |
-| 4 | [M12 (İstanbul Metrosu)](https://tr.wikipedia.org/wiki/M12_%28%C4%B0stanbul_Metrosu%29) · İnşa hâlindeki İstanbul Metrosu hattı | 6,352 | ~630 | 10.1× |
-| 5 | [Nesrin Cavadzade](https://tr.wikipedia.org/wiki/Nesrin_Cavadzade) · Azerbaycan asıllı Türk oyuncu (1982 doğumlu) | 4,415 | ~236 | 18.7× |
+| 1 | [2027 UEFA ülkeler sıralaması](https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1) | 8,115 | ~1,062 | 7.6× |
+| 2 | [M12 (İstanbul Metrosu)](https://tr.wikipedia.org/wiki/M12_%28%C4%B0stanbul_Metrosu%29) · İstanbul Metrosu hattı | 6,257 | ~636 | 9.8× |
+| 3 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 5,536 | ~0 | 110.7× |
+| 4 | [Ayşegül Doğan](https://tr.wikipedia.org/wiki/Ay%C5%9Feg%C3%BCl_Do%C4%9Fan) · Türk siyasetçi | 3,643 | ~51 | 71.4× |
+| 5 | [Abdullah Kiğılı](https://tr.wikipedia.org/wiki/Abdullah_Ki%C4%9F%C4%B1l%C4%B1) · Türk iş insanı (1943–2026) | 3,137 | ~88 | 35.6× |
 <!-- TODAY:END -->
 
 ## Why
