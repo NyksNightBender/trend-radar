@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 18 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 19 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [2027 UEFA ülkeler sıralaması](https://tr.wikipedia.org/wiki/2027_UEFA_%C3%BClkeler_s%C4%B1ralamas%C4%B1) | 8,115 | ~1,062 | 7.6× |
-| 2 | [M12 (İstanbul Metrosu)](https://tr.wikipedia.org/wiki/M12_%28%C4%B0stanbul_Metrosu%29) · İstanbul Metrosu hattı | 6,257 | ~636 | 9.8× |
-| 3 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 5,536 | ~0 | 110.7× |
-| 4 | [Ayşegül Doğan](https://tr.wikipedia.org/wiki/Ay%C5%9Feg%C3%BCl_Do%C4%9Fan) · Türk siyasetçi | 3,643 | ~51 | 71.4× |
-| 5 | [Abdullah Kiğılı](https://tr.wikipedia.org/wiki/Abdullah_Ki%C4%9F%C4%B1l%C4%B1) · Türk iş insanı (1943–2026) | 3,137 | ~88 | 35.6× |
+| 1 | [M12 (İstanbul Metrosu)](https://tr.wikipedia.org/wiki/M12_%28%C4%B0stanbul_Metrosu%29) · İstanbul Metrosu hattı | 15,738 | ~638 | 24.6× |
+| 2 | [Maraş Katliamı](https://tr.wikipedia.org/wiki/Mara%C5%9F_Katliam%C4%B1) · Aralık 1978'de K.Maraş'ta Alevilere ve solculara yönelik katliam | 8,259 | ~144 | 57.2× |
+| 3 | [Ekim 2011 Van depremi](https://tr.wikipedia.org/wiki/Ekim_2011_Van_depremi) · Türkiye'nin Van şehrinde gerçekleşmiş bir deprem | 6,085 | ~110 | 55.1× |
+| 4 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 4,549 | ~0 | 91× |
+| 5 | [Uğur Uçar](https://tr.wikipedia.org/wiki/U%C4%9Fur_U%C3%A7ar) · Türk futbolcu | 3,644 | ~58 | 63.4× |
 <!-- TODAY:END -->
 
 ## Why
