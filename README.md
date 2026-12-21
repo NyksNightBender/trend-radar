@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 19 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 20 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [M12 (İstanbul Metrosu)](https://tr.wikipedia.org/wiki/M12_%28%C4%B0stanbul_Metrosu%29) · İstanbul Metrosu hattı | 15,738 | ~638 | 24.6× |
-| 2 | [Maraş Katliamı](https://tr.wikipedia.org/wiki/Mara%C5%9F_Katliam%C4%B1) · Aralık 1978'de K.Maraş'ta Alevilere ve solculara yönelik katliam | 8,259 | ~144 | 57.2× |
-| 3 | [Ekim 2011 Van depremi](https://tr.wikipedia.org/wiki/Ekim_2011_Van_depremi) · Türkiye'nin Van şehrinde gerçekleşmiş bir deprem | 6,085 | ~110 | 55.1× |
-| 4 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 4,549 | ~0 | 91× |
-| 5 | [Uğur Uçar](https://tr.wikipedia.org/wiki/U%C4%9Fur_U%C3%A7ar) · Türk futbolcu | 3,644 | ~58 | 63.4× |
+| 1 | [Ekim 2011 Van depremi](https://tr.wikipedia.org/wiki/Ekim_2011_Van_depremi) · Türkiye'nin Van şehrinde gerçekleşmiş bir deprem | 13,000 | ~110 | 117.6× |
+| 2 | [M12 (İstanbul Metrosu)](https://tr.wikipedia.org/wiki/M12_%28%C4%B0stanbul_Metrosu%29) · İstanbul Metrosu hattı | 11,850 | ~638 | 18.6× |
+| 3 | [Mete Atatüre](https://tr.wikipedia.org/wiki/Mete_Atat%C3%BCre) · Türk fizik profesörü | 7,278 | ~24 | 145.6× |
+| 4 | [Maraş Katliamı](https://tr.wikipedia.org/wiki/Mara%C5%9F_Katliam%C4%B1) · Aralık 1978'de K.Maraş'ta Alevilere ve solculara yönelik katliam | 5,253 | ~144 | 36.4× |
+| 5 | [Zodiac (seri katil)](https://tr.wikipedia.org/wiki/Zodiac_%28seri_katil%29) · Kuzey Kaliforniya'da 1968 ve 1969 yılları arasında en az yedi kişiyi öldüren ve şifreli mesajlar göndermesiyle tanınan seri katil | 5,158 | ~60 | 86.7× |
 <!-- TODAY:END -->
 
 ## Why
