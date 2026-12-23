@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 21 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 22 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Ekim 2011 Van depremi](https://tr.wikipedia.org/wiki/Ekim_2011_Van_depremi) · Türkiye'nin Van şehrinde gerçekleşmiş bir deprem | 11,247 | ~110 | 101.8× |
-| 2 | [M12 (İstanbul Metrosu)](https://tr.wikipedia.org/wiki/M12_%28%C4%B0stanbul_Metrosu%29) · İstanbul Metrosu hattı | 7,908 | ~638 | 12.4× |
-| 3 | [Nardugan](https://tr.wikipedia.org/wiki/Nardugan) · İdil-Ural yöresindeki Türklerin kutladığı bir bayram. | 5,155 | ~174 | 29.6× |
-| 4 | [Feyyaz Duman](https://tr.wikipedia.org/wiki/Feyyaz_Duman) · Türk oyuncu | 4,202 | ~152 | 27.6× |
-| 5 | [Necati Akpınar](https://tr.wikipedia.org/wiki/Necati_Akp%C4%B1nar) · Türk yapımcı (1962–2026) | 3,940 | ~222 | 17.7× |
+| 1 | [Has Murad Paşa](https://tr.wikipedia.org/wiki/Has_Murad_Pa%C5%9Fa) · Osmanlı devlet adamı | 9,066 | ~327 | 27.7× |
+| 2 | [Sarıkamış Harekâtı](https://tr.wikipedia.org/wiki/Sar%C4%B1kam%C4%B1%C5%9F_Harek%C3%A2t%C4%B1) · Osmanlı ve Rusya arasındaki savaş | 6,497 | ~128 | 51× |
+| 3 | [Feyyaz Duman](https://tr.wikipedia.org/wiki/Feyyaz_Duman) · Türk oyuncu | 5,669 | ~162 | 35× |
+| 4 | [M12 (İstanbul Metrosu)](https://tr.wikipedia.org/wiki/M12_%28%C4%B0stanbul_Metrosu%29) · İstanbul Metrosu hattı | 4,894 | ~666 | 7.3× |
+| 5 | [Ümit Özat](https://tr.wikipedia.org/wiki/%C3%9Cmit_%C3%96zat) · Türk futbolcu | 3,570 | ~168 | 21.3× |
 <!-- TODAY:END -->
 
 ## Why
