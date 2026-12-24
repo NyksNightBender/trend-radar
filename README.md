@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 22 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 23 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Has Murad Paşa](https://tr.wikipedia.org/wiki/Has_Murad_Pa%C5%9Fa) · Osmanlı devlet adamı | 9,066 | ~327 | 27.7× |
-| 2 | [Sarıkamış Harekâtı](https://tr.wikipedia.org/wiki/Sar%C4%B1kam%C4%B1%C5%9F_Harek%C3%A2t%C4%B1) · Osmanlı ve Rusya arasındaki savaş | 6,497 | ~128 | 51× |
-| 3 | [Feyyaz Duman](https://tr.wikipedia.org/wiki/Feyyaz_Duman) · Türk oyuncu | 5,669 | ~162 | 35× |
-| 4 | [M12 (İstanbul Metrosu)](https://tr.wikipedia.org/wiki/M12_%28%C4%B0stanbul_Metrosu%29) · İstanbul Metrosu hattı | 4,894 | ~666 | 7.3× |
-| 5 | [Ümit Özat](https://tr.wikipedia.org/wiki/%C3%9Cmit_%C3%96zat) · Türk futbolcu | 3,570 | ~168 | 21.3× |
+| 1 | [Clint Eastwood](https://tr.wikipedia.org/wiki/Clint_Eastwood) · Amerikalı oyuncu ve film yönetmeni | 19,138 | ~113 | 169.4× |
+| 2 | [Has Murad Paşa](https://tr.wikipedia.org/wiki/Has_Murad_Pa%C5%9Fa) · Osmanlı devlet adamı | 9,125 | ~354 | 25.7× |
+| 3 | [Özgür Çevik](https://tr.wikipedia.org/wiki/%C3%96zg%C3%BCr_%C3%87evik) · Türk oyuncu ve şarkıcı | 4,444 | ~62 | 72.3× |
+| 4 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 3,400 | ~0 | 68× |
+| 5 | [Baba Vanga](https://tr.wikipedia.org/wiki/Baba_Vanga) · Bulgar mistik (1911–1996) | 3,100 | ~39 | 62× |
 <!-- TODAY:END -->
 
 ## Why
