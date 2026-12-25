@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 23 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 24 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Clint Eastwood](https://tr.wikipedia.org/wiki/Clint_Eastwood) · Amerikalı oyuncu ve film yönetmeni | 19,138 | ~113 | 169.4× |
-| 2 | [Has Murad Paşa](https://tr.wikipedia.org/wiki/Has_Murad_Pa%C5%9Fa) · Osmanlı devlet adamı | 9,125 | ~354 | 25.7× |
-| 3 | [Özgür Çevik](https://tr.wikipedia.org/wiki/%C3%96zg%C3%BCr_%C3%87evik) · Türk oyuncu ve şarkıcı | 4,444 | ~62 | 72.3× |
-| 4 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 3,400 | ~0 | 68× |
-| 5 | [Baba Vanga](https://tr.wikipedia.org/wiki/Baba_Vanga) · Bulgar mistik (1911–1996) | 3,100 | ~39 | 62× |
+| 1 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 7,617 | ~0 | 152.3× |
+| 2 | [Clint Eastwood](https://tr.wikipedia.org/wiki/Clint_Eastwood) · Amerikalı oyuncu ve yönetmen (1930–2026) | 5,037 | ~114 | 44.2× |
+| 3 | [Olgun Şimşek](https://tr.wikipedia.org/wiki/Olgun_%C5%9Eim%C5%9Fek) · Türk oyuncu | 4,652 | ~281 | 16.6× |
+| 4 | [Burçin Orhon](https://tr.wikipedia.org/wiki/Bur%C3%A7in_Orhon) · Türk oyuncu ve dansçı | 4,138 | ~35 | 82.8× |
+| 5 | [Richarlison](https://tr.wikipedia.org/wiki/Richarlison) · Brezilyalı futbolcu | 3,836 | ~40 | 76.7× |
 <!-- TODAY:END -->
 
 ## Why
