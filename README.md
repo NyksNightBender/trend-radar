@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 24 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 25 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 7,617 | ~0 | 152.3× |
-| 2 | [Clint Eastwood](https://tr.wikipedia.org/wiki/Clint_Eastwood) · Amerikalı oyuncu ve yönetmen (1930–2026) | 5,037 | ~114 | 44.2× |
-| 3 | [Olgun Şimşek](https://tr.wikipedia.org/wiki/Olgun_%C5%9Eim%C5%9Fek) · Türk oyuncu | 4,652 | ~281 | 16.6× |
-| 4 | [Burçin Orhon](https://tr.wikipedia.org/wiki/Bur%C3%A7in_Orhon) · Türk oyuncu ve dansçı | 4,138 | ~35 | 82.8× |
-| 5 | [Richarlison](https://tr.wikipedia.org/wiki/Richarlison) · Brezilyalı futbolcu | 3,836 | ~40 | 76.7× |
+| 1 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 4,203 | ~0 | 84.1× |
+| 2 | [TUSAŞ Kaan](https://tr.wikipedia.org/wiki/TUSA%C5%9E_Kaan) · Türkiye’nin geliştirdiği 5. nesil savaş jeti | 3,693 | ~226 | 16.3× |
+| 3 | [Noel](https://tr.wikipedia.org/wiki/Noel) · çoğunlukla 25 Aralık'ta İsa'nın doğumunun kutlandığı bayram | 3,344 | ~141 | 23.7× |
+| 4 | [Suat Kılıç](https://tr.wikipedia.org/wiki/Suat_K%C4%B1l%C4%B1%C3%A7) · Türk siyasetçi | 2,732 | ~62 | 44.4× |
+| 5 | [Clint Eastwood](https://tr.wikipedia.org/wiki/Clint_Eastwood) · Amerikalı oyuncu ve yönetmen (1930–2026) | 2,636 | ~118 | 22.2× |
 <!-- TODAY:END -->
 
 ## Why
