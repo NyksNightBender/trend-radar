@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 25 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 26 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 4,203 | ~0 | 84.1× |
-| 2 | [TUSAŞ Kaan](https://tr.wikipedia.org/wiki/TUSA%C5%9E_Kaan) · Türkiye’nin geliştirdiği 5. nesil savaş jeti | 3,693 | ~226 | 16.3× |
-| 3 | [Noel](https://tr.wikipedia.org/wiki/Noel) · çoğunlukla 25 Aralık'ta İsa'nın doğumunun kutlandığı bayram | 3,344 | ~141 | 23.7× |
-| 4 | [Suat Kılıç](https://tr.wikipedia.org/wiki/Suat_K%C4%B1l%C4%B1%C3%A7) · Türk siyasetçi | 2,732 | ~62 | 44.4× |
-| 5 | [Clint Eastwood](https://tr.wikipedia.org/wiki/Clint_Eastwood) · Amerikalı oyuncu ve yönetmen (1930–2026) | 2,636 | ~118 | 22.2× |
+| 1 | [Nene Hatun](https://tr.wikipedia.org/wiki/Nene_Hatun) · Türk kadın kahraman ve direnişçi (1854–1955) | 10,727 | ~132 | 81× |
+| 2 | [Pakize Barışta](https://tr.wikipedia.org/wiki/Pakize_Bar%C4%B1%C5%9Fta) · gazeteci | 8,495 | ~5 | 169.9× |
+| 3 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 3,698 | ~0 | 74× |
+| 4 | [Cemil Tugay](https://tr.wikipedia.org/wiki/Cemil_Tugay) · İzmir Büyükşehir Belediye Başkanı | 3,203 | ~158 | 20.3× |
+| 5 | [Deniz Baysal](https://tr.wikipedia.org/wiki/Deniz_Baysal) · Türk oyuncu | 2,741 | ~299 | 9.2× |
 <!-- TODAY:END -->
 
 ## Why
