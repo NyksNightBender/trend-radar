@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 26 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 27 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Nene Hatun](https://tr.wikipedia.org/wiki/Nene_Hatun) · Türk kadın kahraman ve direnişçi (1854–1955) | 10,727 | ~132 | 81× |
-| 2 | [Pakize Barışta](https://tr.wikipedia.org/wiki/Pakize_Bar%C4%B1%C5%9Fta) · gazeteci | 8,495 | ~5 | 169.9× |
-| 3 | [Güneşli Günler](https://tr.wikipedia.org/wiki/G%C3%BCne%C5%9Fli_G%C3%BCnler) | 3,698 | ~0 | 74× |
-| 4 | [Cemil Tugay](https://tr.wikipedia.org/wiki/Cemil_Tugay) · İzmir Büyükşehir Belediye Başkanı | 3,203 | ~158 | 20.3× |
-| 5 | [Deniz Baysal](https://tr.wikipedia.org/wiki/Deniz_Baysal) · Türk oyuncu | 2,741 | ~299 | 9.2× |
+| 1 | [Naim Süleymanoğlu](https://tr.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu) · Türk millî halterci (1967–2017) | 6,631 | ~335 | 19.8× |
+| 2 | [Pakize Barışta](https://tr.wikipedia.org/wiki/Pakize_Bar%C4%B1%C5%9Fta) · Türk gazeteci ve şarkı sözü yazarı | 4,050 | ~6 | 81× |
+| 3 | [Fedon](https://tr.wikipedia.org/wiki/Fedon) · Türk şarkıcı | 3,487 | ~46 | 69.7× |
+| 4 | [Mehmet Âkif Ersoy](https://tr.wikipedia.org/wiki/Mehmet_%C3%82kif_Ersoy) · Yazar | 3,640 | ~402 | 9.1× |
+| 5 | [Deniz Baysal](https://tr.wikipedia.org/wiki/Deniz_Baysal) · Türk oyuncu | 3,459 | ~324 | 10.7× |
 <!-- TODAY:END -->
 
 ## Why
