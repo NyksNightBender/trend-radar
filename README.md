@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 27 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 28 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Naim Süleymanoğlu](https://tr.wikipedia.org/wiki/Naim_S%C3%BCleymano%C4%9Flu) · Türk millî halterci (1967–2017) | 6,631 | ~335 | 19.8× |
-| 2 | [Pakize Barışta](https://tr.wikipedia.org/wiki/Pakize_Bar%C4%B1%C5%9Fta) · Türk gazeteci ve şarkı sözü yazarı | 4,050 | ~6 | 81× |
-| 3 | [Fedon](https://tr.wikipedia.org/wiki/Fedon) · Türk şarkıcı | 3,487 | ~46 | 69.7× |
-| 4 | [Mehmet Âkif Ersoy](https://tr.wikipedia.org/wiki/Mehmet_%C3%82kif_Ersoy) · Yazar | 3,640 | ~402 | 9.1× |
-| 5 | [Deniz Baysal](https://tr.wikipedia.org/wiki/Deniz_Baysal) · Türk oyuncu | 3,459 | ~324 | 10.7× |
+| 1 | [Küba](https://tr.wikipedia.org/wiki/K%C3%BCba) · Karayipler'de bir ada ülkesi | 17,596 | ~162 | 108.6× |
+| 2 | [Uludere Olayı](https://tr.wikipedia.org/wiki/Uludere_Olay%C4%B1) | 6,138 | ~60 | 102.3× |
+| 3 | [Fidel Castro](https://tr.wikipedia.org/wiki/Fidel_Castro) · Kübalı devrimci, düşünür, yazar, asker ve siyasetçi ve eski Küba Cumhuriyeti Cumhurbaşkanı (1926–2016) | 5,060 | ~129 | 39.2× |
+| 4 | [Miguel Díaz-Canel](https://tr.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel) · Küba Cumhurbaşkanı | 4,378 | ~53 | 82.6× |
+| 5 | [Arek cevizi](https://tr.wikipedia.org/wiki/Arek_cevizi) | 3,805 | ~6 | 76.1× |
 <!-- TODAY:END -->
 
 ## Why
