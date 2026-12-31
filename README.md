@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 29 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 30 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Cem Sultan](https://tr.wikipedia.org/wiki/Cem_Sultan) · II. Bayezid'in kardeşi ve Fâtih Sultan Mehmed'in oğlu | 18,946 | ~484 | 39.1× |
-| 2 | [Küba](https://tr.wikipedia.org/wiki/K%C3%BCba) · Karayipler'de bir ada ülkesi | 9,253 | ~180 | 51.4× |
-| 3 | [Fidel Castro](https://tr.wikipedia.org/wiki/Fidel_Castro) · Kübalı devrimci, düşünür, yazar, asker ve siyasetçi ve eski Küba Cumhuriyeti Cumhurbaşkanı (1926–2016) | 5,861 | ~136 | 43.1× |
-| 4 | [Otlukbeli Muharebesi](https://tr.wikipedia.org/wiki/Otlukbeli_Muharebesi) · 1473 yılında II. Mehmed ile Uzun Hasan arasında gerçekleşen bir meydan muharebesi | 6,150 | ~476 | 12.9× |
-| 5 | [Che Guevara](https://tr.wikipedia.org/wiki/Che_Guevara) · Arjantinli Marksist devrimci (1928–1967) | 5,747 | ~284 | 20.3× |
+| 1 | [Ediz Gürel](https://tr.wikipedia.org/wiki/Ediz_G%C3%BCrel) · Türk satranç oyuncusu | 6,960 | ~47 | 139.2× |
+| 2 | [Cem Sultan](https://tr.wikipedia.org/wiki/Cem_Sultan) · II. Bayezid'in kardeşi ve Fâtih Sultan Mehmed'in oğlu | 6,957 | ~484 | 14.4× |
+| 3 | [Ahmet Türk](https://tr.wikipedia.org/wiki/Ahmet_T%C3%BCrk) · Türk siyasetçi ve Mardin Büyükşehir Belediye Başkanı | 4,293 | ~342 | 12.6× |
+| 4 | [Eskipazar](https://tr.wikipedia.org/wiki/Eskipazar) · Karabük ilçesi | 3,239 | ~58 | 55.8× |
+| 5 | [Magnus Carlsen](https://tr.wikipedia.org/wiki/Magnus_Carlsen) · Norveçli satranç büyükustası | 3,229 | ~155 | 20.8× |
 <!-- TODAY:END -->
 
 ## Why
