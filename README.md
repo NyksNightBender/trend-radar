@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 30 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 31 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Ediz Gürel](https://tr.wikipedia.org/wiki/Ediz_G%C3%BCrel) · Türk satranç oyuncusu | 6,960 | ~47 | 139.2× |
-| 2 | [Cem Sultan](https://tr.wikipedia.org/wiki/Cem_Sultan) · II. Bayezid'in kardeşi ve Fâtih Sultan Mehmed'in oğlu | 6,957 | ~484 | 14.4× |
-| 3 | [Ahmet Türk](https://tr.wikipedia.org/wiki/Ahmet_T%C3%BCrk) · Türk siyasetçi ve Mardin Büyükşehir Belediye Başkanı | 4,293 | ~342 | 12.6× |
-| 4 | [Eskipazar](https://tr.wikipedia.org/wiki/Eskipazar) · Karabük ilçesi | 3,239 | ~58 | 55.8× |
-| 5 | [Magnus Carlsen](https://tr.wikipedia.org/wiki/Magnus_Carlsen) · Norveçli satranç büyükustası | 3,229 | ~155 | 20.8× |
+| 1 | [Yılbaşı](https://tr.wikipedia.org/wiki/Y%C4%B1lba%C5%9F%C4%B1) · yeni yılın ilk günü | 10,028 | ~84 | 118.7× |
+| 2 | [Serdar Ortaç](https://tr.wikipedia.org/wiki/Serdar_Orta%C3%A7) · Türk şarkıcı, şarkı yazarı ve besteci | 7,381 | ~103 | 71.7× |
+| 3 | [Seda Sayan](https://tr.wikipedia.org/wiki/Seda_Sayan) · Türk şarkıcı, oyuncu ve sunucu | 6,504 | ~223 | 29.2× |
+| 4 | [Burak Sevinç](https://tr.wikipedia.org/wiki/Burak_Sevin%C3%A7) · Türk oyuncu ve müzisyen | 6,019 | ~182 | 33.2× |
+| 5 | [Ekin Koç](https://tr.wikipedia.org/wiki/Ekin_Ko%C3%A7) · Türk oyuncu | 5,775 | ~222 | 26× |
 <!-- TODAY:END -->
 
 ## Why
