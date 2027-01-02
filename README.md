@@ -8,15 +8,15 @@
 **Live site: [nyksnightbender.github.io/trend-radar](https://nyksnightbender.github.io/trend-radar/)** (in Turkish, with an archive and an RSS feed)
 
 <!-- TODAY:START -->
-**Biggest jumps on Turkish Wikipedia, 31 December 2026** ([full list](https://nyksnightbender.github.io/trend-radar/))
+**Biggest jumps on Turkish Wikipedia, 1 January 2027** ([full list](https://nyksnightbender.github.io/trend-radar/))
 
 | # | Page | Views | Usual | Jump |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | [Yılbaşı](https://tr.wikipedia.org/wiki/Y%C4%B1lba%C5%9F%C4%B1) · yeni yılın ilk günü | 10,028 | ~84 | 118.7× |
-| 2 | [Serdar Ortaç](https://tr.wikipedia.org/wiki/Serdar_Orta%C3%A7) · Türk şarkıcı, şarkı yazarı ve besteci | 7,381 | ~103 | 71.7× |
-| 3 | [Seda Sayan](https://tr.wikipedia.org/wiki/Seda_Sayan) · Türk şarkıcı, oyuncu ve sunucu | 6,504 | ~223 | 29.2× |
-| 4 | [Burak Sevinç](https://tr.wikipedia.org/wiki/Burak_Sevin%C3%A7) · Türk oyuncu ve müzisyen | 6,019 | ~182 | 33.2× |
-| 5 | [Ekin Koç](https://tr.wikipedia.org/wiki/Ekin_Ko%C3%A7) · Türk oyuncu | 5,775 | ~222 | 26× |
+| 1 | [Hamal (dizi)](https://tr.wikipedia.org/wiki/Hamal_%28dizi%29) | 11,832 | ~0 | 236.6× |
+| 2 | [Emel Sayın](https://tr.wikipedia.org/wiki/Emel_Say%C4%B1n) · Türk ses sanatçısı ve oyuncu | 5,921 | ~186 | 31.8× |
+| 3 | [Oktay Kaynarca](https://tr.wikipedia.org/wiki/Oktay_Kaynarca) · Türk oyuncu | 5,975 | ~358 | 16.7× |
+| 4 | [Kâzım Koyuncu](https://tr.wikipedia.org/wiki/K%C3%A2z%C4%B1m_Koyuncu) · Türk müzisyen (1971–2005) | 4,705 | ~376 | 12.5× |
+| 5 | [Yılbaşı](https://tr.wikipedia.org/wiki/Y%C4%B1lba%C5%9F%C4%B1) · yeni yılın ilk günü | 4,398 | ~88 | 50× |
 <!-- TODAY:END -->
 
 ## Why
